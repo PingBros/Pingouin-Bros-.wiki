@@ -1,0 +1,1 @@
+![](https://github.com/PingBros/Pingouin-Bros-/blob/55dfb53a6eac071d4fe67ca7d518b4f10fc185d6/Compr%C3%A9hension.jpg)
